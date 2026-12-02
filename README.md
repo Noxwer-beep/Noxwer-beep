@@ -1,10 +1,10 @@
 # Maximilian Jatzkowski
 
-IT security and systems, with a developer background. I run a small homelab, build
+IT security and SOC, with a developer background. I run a small homelab, build
 the tools I need for it, and write down what broke.
 
-Based in Marl, NRW. Looking for a **Werkstudent role in IT security / SOC**
-(16–20 h/week) or a junior role where practical work counts.
+Based in Marl, NRW. Available immediately for a **Werkstudent role in IT security
+/ SOC** (16–20 h/week), or a junior role where practical work counts.
 
 ## Selected work
 
